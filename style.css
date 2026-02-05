@@ -1,0 +1,116 @@
+@import url("https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&family=Pixelify+Sans:wght@600&display=swap");
+body {
+
+  background: linear-gradient(to right, rgb(243, 70, 122), rgb(224, 130, 238));
+  position: relative;
+  margin: 0px;
+  font-family: "Google Sans Code", monospace;
+}
+main {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  width: 75%;
+  height: 90vh;
+  margin: 5vh auto;
+}
+.Player1 {
+  background-color: rgba(250, 208, 219, 0.734);
+  width: 50%;
+}
+.Player2 {
+  background-color: rgba(176, 135, 146, 0.734);
+  width: 50%;
+}
+.current-score1 {
+  text-align: center;
+  font-size: 30pt;
+}
+
+.current-score2 {
+  text-align: center;
+    font-size: 30pt;
+}
+.Score1 {
+  text-align: center;
+  margin: 1px;
+  color: crimson;
+  font-size: 90pt;
+  padding-bottom: 150px;
+}
+.Score2 {
+  text-align: center;
+  margin: 1px;
+  color: crimson;
+  font-size: 90pt;
+  padding-bottom: 150px;
+}
+.s {
+    text-align: center;
+    font-size: 25pt;
+    padding: 0%;
+    margin: 0%;
+}
+.p {
+    text-align: center;
+    margin-top: 5vh;
+    color: rgba(0, 0, 0, 0.656);
+    font-size: 30pt;
+}
+section {
+    color: white;
+    background-color: #EA3788;
+    width: 60%;
+    height: 20vh;
+    margin: 10vh auto;
+    border-radius: 20px;
+    padding-top: 15px;
+}
+img {
+    position: absolute;
+    height: 130px;
+    top: 150px;
+    right: 45.5%;
+}
+.New-Game {
+    position: absolute;
+    background-color: white;
+    border: none;
+    padding: 20px;
+    border-radius: 20px;
+    font-weight: bolder;
+    right: 45.5%;
+    top: 25px;
+    cursor: pointer;
+}
+.Roll-Dice {
+    position: absolute;
+    background-color: white;
+    border: none;
+    padding: 20px;
+    border-radius: 20px;
+    font-weight: bolder;
+    right: 45.5%;
+    top: 530px;
+    cursor: pointer;
+}
+.Hold {
+    position: absolute;
+    background-color: white;
+    border: none;
+    padding: 20px;
+    border-radius: 20px;
+    font-weight: bolder;
+    right: 46.5%;
+    top: 610px;
+    cursor: pointer;
+}
+span {
+  position: absolute;
+  text-align: center;
+  font-weight: bolder;
+  font-size: 18pt;
+  left: 42.5%;
+  top: 365px;
+  width: 15%;
+}
