@@ -78,11 +78,13 @@ document.querySelector(".New-Game").addEventListener("click", function () {
   currentplayer = 1;
   score1 = 0;
   score2 = 0;
+  document.querySelector("img").src = "./images/Unknown Dice.jpg";
   displaymsg("span", "Start Rolling ...");
   displaymsg(".current-score1", currentScore1);
   displaymsg(".current-score2", currentScore2);
   displaymsg(".Score1", score1);
   displaymsg(".Score2", score2);
+
 });
 document.querySelector(".Hold").addEventListener("click", function () {
   if (currentplayer === 1) {
